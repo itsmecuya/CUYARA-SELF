@@ -1,0 +1,19 @@
+{
+    "language": "id",
+    "autoReadStatus": false,
+    "autoLikeStatus": false,
+    "downloadMediaStatus": true,
+    "sensorNomor": false,
+    "antiTelpon": false,
+    "autoKickStory": false,
+    "blackList": [
+        "628987654321",
+        "628123456789"
+    ],
+    "whiteList": [],
+    "emojis": [
+        "💚",
+        "👍",
+        "🙏"
+    ]
+}
